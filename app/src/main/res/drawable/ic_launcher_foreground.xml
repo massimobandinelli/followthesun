@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder mark: sun + horizon + whiskers, accent on ink. No app icon has been designed yet (see README "Assets"). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#EC3013"
+        android:pathData="M44,50 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 z" />
+    <path
+        android:fillColor="#EC3013"
+        android:pathData="M32,49h8v2h-8z" />
+    <path
+        android:fillColor="#EC3013"
+        android:pathData="M68,49h8v2h-8z" />
+    <path
+        android:fillColor="#EC3013"
+        android:pathData="M27,65h54v3h-54z" />
+</vector>

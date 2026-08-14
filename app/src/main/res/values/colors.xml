@@ -1,0 +1,4 @@
+<resources>
+    <!-- Ink / camera chrome — window background so there's no flash before Compose draws. -->
+    <color name="ink">#100F0F</color>
+</resources>
